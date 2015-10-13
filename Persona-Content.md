@@ -1,3 +1,1 @@
-50+ words that describe you.
-
-Mother Wife Artist Designer Student Determined Tired Sarcastic 
+Designer Student Sarcastic Mother Wife Sister Daughter Granddaughter Great Granddaughter Tall Determined Childlike Motivated Stoic Tired Imaginative Inventive Tomboy Affectionate Creative Friendly Independent Loyal Feminist Reliable Confident Persistent Religious Musical Anxious Introverted Articulate Competent Immature Intelligent Open-Minded Reserved Claustrophobic Night Owl Stubborn Brat Cautious Trusting Trustworthy Crafty Nerd Aspiring Goofy Acoustic 
